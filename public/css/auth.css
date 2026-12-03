@@ -1,0 +1,297 @@
+:root {
+    --auth-primary: #2563eb;
+    --auth-primary-dark: #1d4ed8;
+    --auth-cyan: #22d3ee;
+    --auth-text: #172033;
+    --auth-muted: #64748b;
+    --auth-border: #dbe3ef;
+}
+
+/* Halaman */
+.auth-page {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    overflow: hidden;
+    background: #f1f5f9;
+    color: var(--auth-text);
+    font-family: "DM Sans", sans-serif;
+}
+
+.auth-background {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(34, 211, 238, 0.18), transparent 32%),
+        radial-gradient(circle at 85% 80%, rgba(37, 99, 235, 0.16), transparent 35%),
+        linear-gradient(135deg, #f8fafc, #eaf2ff);
+    pointer-events: none;
+}
+
+/* Pembungkus konten */
+.auth-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 460px;
+    margin: auto;
+}
+
+/* Brand */
+.auth-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 28px;
+    color: var(--auth-text);
+    text-decoration: none;
+}
+
+.auth-brand-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, var(--auth-primary), #0891b2);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.24);
+    color: #fff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.auth-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.auth-brand-text span {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -0.6px;
+}
+
+.auth-brand-text small {
+    color: var(--auth-muted);
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+/* Card login/register */
+.auth-card {
+    padding: 36px;
+    border: 1px solid rgba(219, 227, 239, 0.9);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.09);
+    backdrop-filter: blur(12px);
+}
+
+.auth-heading {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.auth-heading h1,
+.auth-heading h2 {
+    margin: 0 0 8px;
+    color: var(--auth-text);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -0.7px;
+}
+
+.auth-heading p {
+    margin: 0;
+    color: var(--auth-muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Form dan field */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.auth-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.auth-field label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.auth-input {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin: 0 !important;
+    padding: 12px 14px;
+    border: 1px solid var(--auth-border) !important;
+    border-radius: 11px !important;
+    outline: none;
+    background: #f8fafc !important;
+    color: var(--auth-text) !important;
+    font: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.auth-input::placeholder {
+    color: #94a3b8;
+}
+
+.auth-input:focus {
+    border-color: var(--auth-primary) !important;
+    background: #fff !important;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.11);
+}
+
+/* Error dan status */
+.auth-error {
+    margin-top: 5px;
+    color: #dc2626;
+    font-size: 12px;
+}
+
+.auth-card [role="status"] {
+    margin-bottom: 18px;
+    border-radius: 10px;
+    background: #ecfdf5;
+    padding: 12px 14px;
+    color: #047857;
+    font-size: 13px;
+}
+
+/* Opsi login */
+.auth-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.auth-remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--auth-muted);
+}
+
+.auth-remember input {
+    accent-color: var(--auth-primary);
+}
+
+.auth-link {
+    color: var(--auth-primary);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-link:hover {
+    color: var(--auth-primary-dark);
+    text-decoration: underline;
+}
+
+/* Tombol */
+.auth-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 49px;
+    margin-top: 4px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--auth-primary), #0891b2);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+.auth-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.26);
+    filter: brightness(1.03);
+}
+
+.auth-button:active {
+    transform: translateY(0);
+}
+
+/* Pindah login/register */
+.auth-switch {
+    margin-top: 24px;
+    color: var(--auth-muted);
+    font-size: 13px;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: var(--auth-primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.auth-footer {
+    margin-top: 24px;
+    color: #94a3b8;
+    font-size: 11px;
+    text-align: center;
+}
+
+.auth-footer p {
+    margin: 0 0 4px;
+    font-weight: 600;
+}
+
+.auth-footer span {
+    letter-spacing: 0.2px;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 520px) {
+    .auth-page {
+        padding: 28px 16px;
+    }
+
+    .auth-card {
+        padding: 28px 22px;
+        border-radius: 20px;
+    }
+
+    .auth-heading h1,
+    .auth-heading h2 {
+        font-size: 24px;
+    }
+
+    .auth-brand {
+        margin-bottom: 22px;
+    }
+}
